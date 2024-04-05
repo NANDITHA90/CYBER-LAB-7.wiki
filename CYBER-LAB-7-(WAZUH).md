@@ -48,8 +48,18 @@
 
 > ACTIVE
 
+#### Verify Wazuh Manager
+
+- Command : `systemctl status wazuh-manager`
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-7/assets/85455463/273b1b8a-99d3-4a81-ae7c-b3cbfc5cab6e)
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-7/assets/85455463/ff4a7ceb-1a16-4698-aa26-ce12912582cf)
+
+> ACTIVE
 
 
+***
 
 
 
