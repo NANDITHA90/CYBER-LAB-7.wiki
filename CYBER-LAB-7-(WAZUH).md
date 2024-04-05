@@ -30,7 +30,7 @@
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-7/assets/85455463/83bf8a60-1b3d-4022-8bb9-6fe941c7c7bd)
 
-### Verify Wazuh Indexer 
+#### Verify Wazuh Indexer 
 
 - We have to Verify whether the Wazuh Indexer is working or not.
 
@@ -40,7 +40,13 @@
 
 > ACTIVE
 
+#### Verify Wazuh Dashboard
 
+- Command : `systemctl status wazuh-dashboard`
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-7/assets/85455463/3cd37c3c-dd39-4176-93ec-d1da269bbe7a)
+
+> ACTIVE
 
 
 
