@@ -82,6 +82,20 @@
 
 ![Screenshot 2024-04-04 094309](https://github.com/NANDITHA90/CYBER-LAB-7/assets/85455463/56de6b3f-0a2c-4b02-9489-07651b104dc2)
 
+## Installing the vulnerable version of XZ
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-7/assets/85455463/2df1b276-bbd6-4103-8a3f-7564e1e4b7fb)
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-7/assets/85455463/530db078-183f-4467-83d1-5dd096f73731)
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-7/assets/85455463/3d246ae3-29bb-4e55-b309-8334614b9318)
+
+## Victim Machine: Environment Setup of AGENT in Windows
+
+- Download from : `https://documentation.wazuh.com/current/installation-guide/wazuh-agent/wazuh-agent-package-windows.html.`
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-7/assets/85455463/10a531ce-f54d-46df-98d8-136831dfb38d)
+
 
 ***
 
