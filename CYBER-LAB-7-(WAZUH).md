@@ -58,6 +58,13 @@
 
 > ACTIVE
 
+### `ossec.conf` File
+
+- Make some changes in the file : `/var/ossec/etc/ossec.conf`
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-7/assets/85455463/9d8d8dc6-df2b-45c9-a8d9-3b71502a796e)
+
+
 ### Checking Wazuh Dashboard
 
 ![Screenshot 2024-04-03 230902](https://github.com/NANDITHA90/CYBER-LAB-7/assets/85455463/4999950e-7142-4540-acb4-4f7481ad5a37)
