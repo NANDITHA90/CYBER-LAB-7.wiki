@@ -64,6 +64,8 @@
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-7/assets/85455463/9d8d8dc6-df2b-45c9-a8d9-3b71502a796e)
 
+![image](https://github.com/NANDITHA90/CYBER-LAB-7/assets/85455463/2c8279d4-7610-43d5-9f3c-1263c48421d0)
+
 
 ### Checking Wazuh Dashboard
 
