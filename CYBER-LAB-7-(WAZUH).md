@@ -58,6 +58,14 @@
 
 > ACTIVE
 
+### Checking Wazuh Dashboard
+
+![Screenshot 2024-04-03 230902](https://github.com/NANDITHA90/CYBER-LAB-7/assets/85455463/4999950e-7142-4540-acb4-4f7481ad5a37)
+
+## AGENT
+
+### Victim Machine: Environment Setup of AGENT in `Kali Linux`
+
 ![Screenshot 2024-04-04 093735](https://github.com/NANDITHA90/CYBER-LAB-7/assets/85455463/2155ded0-1304-4039-b10e-6b7add969299)
 
 ![Screenshot 2024-04-04 093755](https://github.com/NANDITHA90/CYBER-LAB-7/assets/85455463/c118a390-8069-45e8-a6f5-a058d82770c8)
